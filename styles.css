@@ -298,3 +298,11 @@ a.project-card:hover { color: inherit; }
 .skill-group { margin-top: 1rem; }
 .skill-group h4 { font-size: 1rem; color: #555; margin-bottom: 0.25rem; }
 .skill-group .skill-tags { margin-top: 0.25rem; }
+
+/* Compact grouped skill lists: two columns, label inline */
+.skill-groups { display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem 2rem; margin-top: 0.75rem; }
+.skill-group { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; margin-top: 0; }
+.skill-group h4 { font-size: 0.9rem; color: #555; margin: 0; white-space: nowrap; }
+.skill-group .skill-tags { margin-top: 0; gap: 0.4rem; }
+.skill-group .skill-tags span { font-size: 0.85rem; padding: 0.15rem 0.6rem; }
+@media (max-width: 600px) { .skill-groups { grid-template-columns: 1fr; } }
