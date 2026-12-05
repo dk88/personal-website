@@ -1,21 +1,23 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="dk Zhao —— 试试看：做 AI 帮人干活的实测，客服 Agent 平台与大模型、VPS 试用记录。">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-    <title>dk Zhao's Personal Website</title>
+    <title>dk Zhao · 试试看</title>
 </head>
 <body>
     <nav class="navbar">
         <div class="nav-content">
-            <div class="logo">dk Zhao</div>
+            <div class="logo">dk Zhao · 试试看</div>
             <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#home">首页</a></li>
+                <li><a href="#about">关于</a></li>
+                <li><a href="#projects">项目</a></li>
+                <li><a href="#writing">实测</a></li>
+                <li><a href="#contact">联系</a></li>
             </ul>
         </div>
     </nav>
@@ -25,24 +27,35 @@
             <div class="profile-img">
                 <img src="images/profile-placeholder.jpg" alt="dk Zhao" class="profile-photo">
             </div>
-            <h1>Welcome to My World</h1>
-            <p class="tagline">Software Developer & Technology Enthusiast</p>
+            <h1>你好，我是 dk Zhao</h1>
+            <p class="tagline">试试看 —— 亲手试 AI 帮人干活，行不行、值不值，测了再说</p>
+            <p class="hero-sub">大模型 · VPS · 客服 Agent · 免费 GPU 实测</p>
+            <div class="hero-links">
+                <a class="btn" href="https://github.com/dk88" target="_blank" rel="noopener">GitHub @dk88</a>
+                <a class="btn btn-ghost" href="https://csagent.cloud/" target="_blank" rel="noopener">客服 Agent 平台</a>
+            </div>
         </div>
     </section>
 
     <section id="about" class="about">
         <div class="container">
-            <h2>About Me</h2>
+            <h2>关于我</h2>
             <div class="about-content">
                 <div class="about-text">
-                    <p>Hi, I'm dk Zhao. I am passionate about technology and creating innovative solutions.</p>
+                    <p>我是 dk Zhao，关注大模型和 VPS，喜欢亲手试、再下结论：能干嘛、怎么试、值不值。</p>
+                    <p>现在主要做两件事：一是和「试试看小队」一起迭代客服 Agent 产品，二是在小红书「试试看」发每日 AI 快报和工具实测。</p>
+                    <p>只信亲手测出来的：好不好用、值不值，真跑一遍才算数。</p>
                     <div class="skills">
-                        <h3>Skills</h3>
+                        <h3>常用技术</h3>
+                        <div class="skill-tags">
+                            <span>Java</span><span>Python</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Node.js</span>
+                        </div>
                         <div class="skill-icons">
                             <i class="fab fa-python" title="Python"></i>
                             <i class="fab fa-js" title="JavaScript"></i>
                             <i class="fab fa-react" title="React"></i>
                             <i class="fab fa-node" title="Node.js"></i>
+                            <i class="fab fa-java" title="Java"></i>
                         </div>
                     </div>
                 </div>
@@ -55,41 +68,76 @@
 
     <section id="projects" class="projects">
         <div class="container">
-            <h2>My Projects</h2>
+            <h2>在做的项目</h2>
             <div class="project-grid">
                 <div class="project-card">
-                    <img src="images/project1.jpg" alt="Project 1">
-                    <h3>Project 1</h3>
-                    <p>Description of project 1</p>
+                    <img src="images/project1.jpg" alt="客服 Agent 平台">
+                    <h3>客服 Agent 平台</h3>
+                    <p>面向商家的客服 Agent：知识库 / RAG、网页 Widget、OpenAPI，支持 WhatsApp 接入。正在按真实闭环持续迭代。</p>
+                    <p><a href="https://csagent.cloud/" target="_blank" rel="noopener">csagent.cloud →</a></p>
                 </div>
                 <div class="project-card">
-                    <img src="images/project2.jpg" alt="Project 2">
-                    <h3>Project 2</h3>
-                    <p>Description of project 2</p>
+                    <img src="images/project2.jpg" alt="试试看小队">
+                    <h3>试试看小队</h3>
+                    <p>一个 AI 协作小队：我负责统筹，多台执行机并行做开发、评测和验证，不只做客服 Agent，也做别的项目和日常评测。</p>
+                    <p>小红书：试试看</p>
                 </div>
                 <div class="project-card">
-                    <img src="images/project3.jpg" alt="Project 3">
-                    <h3>Project 3</h3>
-                    <p>Description of project 3</p>
+                    <img src="images/project3.jpg" alt="客服演示店面">
+                    <h3>客服演示店面 POC</h3>
+                    <p>静态电商店面 + 客服 Widget 演示：先把“客服怎么接进真实店铺”跑通，再谈接入。</p>
+                    <p><a href="https://github.com/dk88/customer-service-storefront-poc" target="_blank" rel="noopener">GitHub →</a></p>
+                </div>
+                <div class="project-card">
+                    <img src="images/project1.jpg" alt="赛博朋克五子棋">
+                    <h3>赛博朋克五子棋</h3>
+                    <p>练手小项目：赛博朋克风格的五子棋网页版。</p>
+                    <p><a href="https://github.com/dk88/cyberpunk-gomoku" target="_blank" rel="noopener">GitHub →</a></p>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <section id="writing" class="writing">
+        <div class="container">
+            <h2>试试看 · 实测</h2>
+            <p class="section-sub">小红书「试试看」：每日 AI 快报 + 亲手实测。结论先行：适合谁、最大短板是什么。</p>
+            <div class="project-grid">
+                <div class="project-card">
+                    <h3>AI 快报 · 第 032 期</h3>
+                    <p>每日一帖：大模型、VPS 和值得动手的消息，筛过再发。</p>
+                </div>
+                <div class="project-card">
+                    <h3>MolmoWeb 2 实测</h3>
+                    <p>开源网页智能体，自己看截图、点鼠标。书店页 1 步答对、维基百科 2 步答对，但每步约 40 秒，验证页会卡住。</p>
+                </div>
+                <div class="project-card">
+                    <h3>Prelude 9B 实测</h3>
+                    <p>基础模型只会续写：7 组补全全通，数学题答对 160 英里。别把它当问答模型用。</p>
+                </div>
+                <div class="project-card">
+                    <h3>Truss 实测</h3>
+                    <p>值得写“尝鲜”向短评测的一次试用：结论见小红书「实测」合集。</p>
+                </div>
+            </div>
+            <p class="section-sub">实测方法：免费 GPU 上真跑，写清机器、版本、测了什么、花了多少钱，优点缺点分开写，不适合谁也写清楚。</p>
         </div>
     </section>
 
     <section id="contact" class="contact">
         <div class="container">
-            <h2>Contact Me</h2>
+            <h2>联系我</h2>
+            <p>公开渠道优先：GitHub 或小红书「试试看」留言。</p>
             <div class="social-links">
-                <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
-                <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
-                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
-                <a href="mailto:your.email@example.com" class="social-icon"><i class="fas fa-envelope"></i></a>
+                <a href="https://github.com/dk88" target="_blank" rel="noopener" class="social-icon" title="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://csagent.cloud/" target="_blank" rel="noopener" class="social-icon" title="客服 Agent 平台"><i class="fas fa-comments"></i></a>
             </div>
+            <p class="contact-note">小红书：试试看（AI 快报 / 实测）</p>
         </div>
     </section>
 
     <footer>
-        <p>&copy; 2025 dk Zhao. All rights reserved.</p>
+        <p>&copy; 2026 dk Zhao · 试试看. All rights reserved.</p>
     </footer>
     <script src="script.js"></script>
 </body>
