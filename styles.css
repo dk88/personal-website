@@ -289,3 +289,7 @@ footer {
         margin: 0.5rem 0;
     }
 }
+
+/* Card links: whole review card is a link, keep normal card text */
+a.project-card { text-decoration: none; color: inherit; display: block; }
+a.project-card:hover { color: inherit; }
