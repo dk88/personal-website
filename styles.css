@@ -1,8 +1,13 @@
 :root {
-    --primary-color: #2c3e50;
-    --secondary-color: #3498db;
-    --text-color: #333;
-    --light-bg: #f4f4f4;
+    --primary-color: #5d4632;
+    --secondary-color: #a06a2c;
+    --accent-color: #c05621;
+    --text-color: #3a2e25;
+    --muted-color: #7a6a58;
+    --light-bg: #faf6ee;
+    --paper-bg: #f7f1e5;
+    --card-bg: #fffdf8;
+    --border-color: #e8dcc8;
 }
 
 * {
@@ -13,8 +18,14 @@
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    line-height: 1.6;
+    line-height: 1.7;
     color: var(--text-color);
+    background: var(--paper-bg);
+}
+
+h1, h2, h3, .logo {
+    font-family: Georgia, 'Songti SC', 'Noto Serif SC', serif;
+    letter-spacing: 0.02em;
 }
 
 .container {
@@ -25,7 +36,8 @@ body {
 
 /* Navbar Styles */
 .navbar {
-    background: var(--primary-color);
+    background: var(--paper-bg);
+    border-bottom: 1px solid var(--border-color);
     padding: 1rem 0;
     position: fixed;
     width: 100%;
@@ -43,7 +55,7 @@ body {
 }
 
 .logo {
-    color: white;
+    color: var(--primary-color);
     font-size: 1.5rem;
     font-weight: bold;
 }
@@ -54,7 +66,7 @@ body {
 }
 
 .nav-links li a {
-    color: white;
+    color: var(--text-color);
     text-decoration: none;
     padding: 0 1rem;
     transition: color 0.3s;
@@ -67,14 +79,14 @@ body {
 /* Hero Section */
 .hero {
     min-height: 100vh;
-    background: linear-gradient(rgba(44, 62, 80, 0.62), rgba(44, 62, 80, 0.62)), url('images/hero-bg.jpg');
+    background: linear-gradient(rgba(58, 42, 28, 0.62), rgba(58, 42, 28, 0.62)), url('images/hero-bg.jpg');
     background-size: cover;
     background-position: center;
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
-    color: white;
+    color: #fdf8ef;
     padding-top: 4rem;
 }
 
@@ -88,7 +100,7 @@ body {
     height: 200px;
     border-radius: 50%;
     margin-bottom: 2rem;
-    border: 5px solid var(--secondary-color);
+    border: 5px solid #e8dcc8;
     object-fit: cover;
 }
 
@@ -113,21 +125,21 @@ body {
 .btn {
     display: inline-block;
     background: var(--secondary-color);
-    color: white;
+    color: #fdf8ef;
     text-decoration: none;
     padding: 0.75rem 1.5rem;
-    border-radius: 8px;
+    border-radius: 999px;
 }
 
 .btn-ghost {
     background: transparent;
-    border: 1px solid white;
+    border: 1px solid #fdf8ef;
 }
 
 /* About Section */
 .about {
     padding: 5rem 0;
-    background: white;
+    background: var(--paper-bg);
 }
 
 .about-content {
@@ -143,7 +155,7 @@ body {
 
 .about-image img {
     width: 100%;
-    border-radius: 10px;
+    border-radius: 12px;
 }
 
 .skills {
@@ -159,7 +171,7 @@ body {
 
 .skill-tags span {
     background: var(--light-bg);
-    border: 1px solid #ddd;
+    border: 1px solid var(--border-color);
     border-radius: 999px;
     padding: 0.25rem 0.75rem;
     font-size: 0.9rem;
@@ -183,12 +195,12 @@ body {
 }
 
 .writing {
-    background: white;
+    background: var(--paper-bg);
 }
 
 .section-sub {
     margin-top: 1rem;
-    color: #555;
+    color: var(--muted-color);
 }
 
 .project-grid {
@@ -199,15 +211,16 @@ body {
 }
 
 .project-card {
-    background: white;
-    border-radius: 10px;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
     overflow: hidden;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 3px 12px rgba(93, 70, 50, 0.08);
     transition: transform 0.3s;
 }
 
 .writing .project-card {
-    background: var(--light-bg);
+    background: var(--card-bg);
 }
 
 .project-card:hover {
@@ -232,10 +245,14 @@ body {
     color: var(--secondary-color);
 }
 
+/* Card links: whole review card is a link, keep normal card text */
+a.project-card { text-decoration: none; color: inherit; display: block; }
+a.project-card:hover { color: inherit; }
+
 /* Contact Section */
 .contact {
     padding: 5rem 0;
-    background: white;
+    background: var(--paper-bg);
     text-align: center;
 }
 
@@ -258,13 +275,13 @@ body {
 
 .contact-note {
     margin-top: 1.5rem;
-    color: #555;
+    color: var(--muted-color);
 }
 
 /* Footer */
 footer {
     background: var(--primary-color);
-    color: white;
+    color: #fdf8ef;
     text-align: center;
     padding: 1rem 0;
 }
@@ -289,20 +306,3 @@ footer {
         margin: 0.5rem 0;
     }
 }
-
-/* Card links: whole review card is a link, keep normal card text */
-a.project-card { text-decoration: none; color: inherit; display: block; }
-a.project-card:hover { color: inherit; }
-
-/* Grouped skill lists */
-.skill-group { margin-top: 1rem; }
-.skill-group h4 { font-size: 1rem; color: #555; margin-bottom: 0.25rem; }
-.skill-group .skill-tags { margin-top: 0.25rem; }
-
-/* Compact grouped skill lists: two columns, label inline */
-.skill-groups { display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem 2rem; margin-top: 0.75rem; }
-.skill-group { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; margin-top: 0; }
-.skill-group h4 { font-size: 0.9rem; color: #555; margin: 0; white-space: nowrap; }
-.skill-group .skill-tags { margin-top: 0; gap: 0.4rem; }
-.skill-group .skill-tags span { font-size: 0.85rem; padding: 0.15rem 0.6rem; }
-@media (max-width: 600px) { .skill-groups { grid-template-columns: 1fr; } }
